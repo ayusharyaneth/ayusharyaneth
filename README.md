@@ -2,9 +2,9 @@
 
 # Ayush Aryan
 
-**Building practical tools for Android, Linux, and everyday workflows.**
+**Building practical, lightweight tools for Android, Linux, and everyday automation.**
 
-<sub>B.Pharm Student · Technology Enthusiast · Developer · India</sub>
+<sub>B.Pharm Student · Developer · India</sub>
 
 <br>
 
@@ -16,19 +16,16 @@
 
 ---
 
-### About Me
+### About
 
-I'm a B.Pharm student exploring software development and practical digital solutions outside of my pharmacy coursework. I enjoy experimenting with new tools, reading documentation, and turning everyday problems into small, user-focused projects.
+I'm a **B.Pharm** student building practical software and automation tools alongside my pharmaceutical studies. I learn by shipping small, self-contained open-source projects—preferring clean, lightweight tools that solve concrete day-to-day problems.
 
-### Current Interests
-
-| Area | Focus |
+| Focus | Exploring |
 | :--- | :--- |
-| **Android** | Offline-first mobile applications and local-first workflows |
-| **Automation** | TypeScript utilities and Telegram bot tooling |
-| **Linux & VPS** | Root-free shell scripts and lightweight background services |
-| **Open Source** | Small, readable, self-contained repositories |
-| **Personal Finance** | Privacy-conscious tracking and data-oriented tools |
+| **Android** | Offline-first mobile apps and APK security tooling |
+| **Linux & VPS** | Root-free Bash utilities and lightweight background services |
+| **Automation** | TypeScript CLI utilities and Telegram bot workflows |
+| **FinTech & Data** | Personal finance tracking and data-oriented tools |
 
 ### Technology Stack
 
