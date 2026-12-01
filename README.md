@@ -8,32 +8,32 @@
 
 <br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-ayusharyaneth-0F172A?style=flat-square&logo=github&logoColor=38BDF8)](https://github.com/ayusharyaneth)
-[![Website](https://img.shields.io/badge/Website-ayusharyan.in-0F172A?style=flat-square&logo=vercel&logoColor=38BDF8)](https://www.ayusharyan.in/)
-[![X](https://img.shields.io/badge/X-@ayusharyaneth-0F172A?style=flat-square&logo=x&logoColor=38BDF8)](https://x.com/ayusharyaneth)
+[![GitHub](https://img.shields.io/badge/GitHub-ayusharyaneth-1E293B?style=flat-square&logo=github&logoColor=38BDF8&labelColor=0F172A)](https://github.com/ayusharyaneth)
+[![Website](https://img.shields.io/badge/Website-ayusharyan.in-1E293B?style=flat-square&logo=vercel&logoColor=38BDF8&labelColor=0F172A)](https://www.ayusharyan.in/)
+[![X](https://img.shields.io/badge/X-@ayusharyaneth-1E293B?style=flat-square&logo=x&logoColor=38BDF8&labelColor=0F172A)](https://x.com/ayusharyaneth)
 
 </div>
 
-<br>
-
 > I'm a B.Pharm student exploring software development and practical digital tools, turning everyday problems into small, lightweight projects.
+
+---
 
 ### About Me
 
 - **Background** — Pursuing a B.Pharm degree while learning and building software independently.
 - **Approach** — Interested in practical programming, lightweight tooling, and clean user-focused design.
-- **What I Build** — Prototyping small utilities that solve concrete day-to-day problems.
-- **How I Learn** — Reading documentation, experimenting in public repositories, and iterating on real projects.
+- **Craft** — Prototyping small utilities that solve concrete day-to-day problems.
+- **Learning** — Growing through documentation, experimentation, and building real projects.
 
 ### Current Interests
 
-| Area | Focus |
+| Topic | Focus |
 | :--- | :--- |
-| `Android` | Offline-first mobile apps and local-first workflows |
-| `Automation` | TypeScript utilities and Telegram bot tooling |
-| `Open Source` | Maintaining small, readable, self-contained repositories |
-| `Linux & VPS` | Root-free shell scripts and background services |
-| `FinTech` | Privacy-conscious tracking and data-oriented tools |
+| `Android Development` | Offline-first mobile apps and local-first workflows |
+| `Software & Automation` | TypeScript utilities and Telegram bot tooling |
+| `Open-Source Projects` | Maintaining small, readable, self-contained repositories |
+| `Linux, VPS & SysAdmin` | Root-free shell scripts and background services |
+| `FinTech & Personal Finance` | Privacy-conscious tracking and data-oriented tools |
 
 ### Technology Stack
 
