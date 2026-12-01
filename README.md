@@ -6,11 +6,11 @@
 
 <sub>B.Pharm Student · Technology Enthusiast · Developer · India</sub>
 
-<br>
-
-[![GitHub](https://img.shields.io/badge/GitHub-ayusharyaneth-1E293B?style=flat-square&logo=github&logoColor=38BDF8&labelColor=0F172A)](https://github.com/ayusharyaneth)
-[![Website](https://img.shields.io/badge/Website-ayusharyan.in-1E293B?style=flat-square&logo=vercel&logoColor=38BDF8&labelColor=0F172A)](https://www.ayusharyan.in/)
-[![X](https://img.shields.io/badge/X-@ayusharyaneth-1E293B?style=flat-square&logo=x&logoColor=38BDF8&labelColor=0F172A)](https://x.com/ayusharyaneth)
+<p align="center">
+  <a href="https://github.com/ayusharyaneth"><img src="https://img.shields.io/badge/GitHub-ayusharyaneth-1E293B?style=flat-square&logo=github&logoColor=38BDF8&labelColor=0F172A" alt="GitHub" /></a>
+  <a href="https://www.ayusharyan.in/"><img src="https://img.shields.io/badge/Website-ayusharyan.in-1E293B?style=flat-square&logo=vercel&logoColor=38BDF8&labelColor=0F172A" alt="Website" /></a>
+  <a href="https://x.com/ayusharyaneth"><img src="https://img.shields.io/badge/X-@ayusharyaneth-1E293B?style=flat-square&logo=x&logoColor=38BDF8&labelColor=0F172A" alt="X" /></a>
+</p>
 
 </div>
 
