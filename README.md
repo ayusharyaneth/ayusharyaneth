@@ -1,45 +1,69 @@
+<div align="center">
+
 # Ayush Aryan
 
-**B.Pharm student · Building practical tools for Android, Linux, and security**
+**Building lightweight, practical tools for Android, Linux, and everyday workflows**
 
-Hey, I'm Ayush—based in Uttarakhand, India. Outside of pharmacy school, I spend my time writing code, tinkering with Linux, and building small, useful software.
+B.Pharm Student · Developer · Technology Enthusiast · Uttarakhand, India
+
+<br>
+
+[![GitHub](https://img.shields.io/badge/GitHub-ayusharyaneth-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ayusharyaneth)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ayusharyan.in-1E3A5F?style=flat-square&logo=vercel&logoColor=white)](https://www.ayusharyan.in/)
+[![X](https://img.shields.io/badge/X-@ayusharyaneth-181717?style=flat-square&logo=x&logoColor=white)](https://x.com/ayusharyaneth)
+
+</div>
 
 ---
 
-### A Little About Me
+### About
 
-I'm currently pursuing a B.Pharm degree while exploring software development on the side. Most of what I build comes from everyday curiosity: learning how Android apps handle data locally, automating repetitive server tasks on Linux, and understanding how application security works in practice. I prefer learning by building real tools rather than collecting certificates.
+I'm a B.Pharm student with an interest in software development, problem-solving, and practical technology. Outside of pharmaceutical studies, I spend time building Android applications, automation scripts, Linux/VPS utilities, and personal finance tools. I'm also interested in financial research, data analysis, and pharmaceutical research. Across everything I build, I prefer clean, functional, lightweight, and user-focused software.
 
-### What I'm Exploring
+### What I Work On
 
-- **Android development** — offline-first mobile apps and local-first privacy
-- **Software engineering** — TypeScript, Node.js, and dependable CLI tooling
-- **Linux & automation** — shell scripting, lightweight services, and server utilities
-- **Application security** — APK analysis workflows and defensive tooling
+- **Android development** — offline-first mobile applications and local data privacy
+- **Software and automation tools** — TypeScript/Node.js utilities and Telegram bot workflows
+- **Linux and VPS utilities** — root-free shell tooling and lightweight background services
+- **Personal finance applications** — privacy-first tracking and structured financial workflows
+- **Technology and data analysis** — exploring financial research, data analysis, and pharmaceutical topics
 
-### Featured Projects
+### Selected Projects
 
-- **Sumvalo** — Offline-first personal finance Android application *(in progress; repository not yet public)*.
-- **[Keepalive](https://github.com/ayusharyaneth/keepalive)** — Lightweight, root-free VPS keep-alive heartbeat utility in pure Bash.
-- **[DroidScan](https://github.com/ayusharyaneth/DroidScan)** — Telegram-based Android APK security scanner with VirusTotal API v3 integration.
+- **Sumvalo** — Offline-first personal finance Android application *(repository not yet public)*.
+- **[DroidScan](https://github.com/ayusharyaneth/DroidScan)** — Telegram-based Android APK security scanner powered by VirusTotal API v3.
+- **[Keepalive](https://github.com/ayusharyaneth/keepalive)** — Lightweight, root-free VPS keep-alive heartbeat utility written in pure Bash.
 
-### My Toolkit
+### Technology
+
+**Languages**
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+**Runtime & Platforms**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-24292F?style=flat-square&logo=linux&logoColor=white)
+
+**Tools**
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
 
 ### GitHub Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=ayusharyaneth&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img height="145" src="https://streak-stats.demolab.com/?user=ayusharyaneth&theme=tokyonight&hide_border=true" alt="Ayush Aryan GitHub contribution streak" />
+  <img height="145" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ayusharyaneth&layout=compact&hide_border=true&theme=tokyonight" alt="Ayush Aryan top languages" />
 </p>
 
 ---
 
-### Connect
+<div align="center">
 
-[GitHub](https://github.com/ayusharyaneth) · [ayusharyan.in](https://www.ayusharyan.in/) · [X (@ayusharyaneth)](https://x.com/ayusharyaneth)
+<sub>[GitHub](https://github.com/ayusharyaneth) · [ayusharyan.in](https://www.ayusharyan.in/) · [X (@ayusharyaneth)](https://x.com/ayusharyaneth)</sub>
+
+</div>
