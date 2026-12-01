@@ -1,10 +1,10 @@
 <div align="center">
 
-# Ayush
+# Ayush Aryan
 
-**Building lightweight tools for Android, Linux, and everyday automation.**
+**Practical software for Android, Linux, and everyday automation.**
 
-B.Pharm student exploring software development, Android applications, automation, and financial research · Uttarakhand, India
+<code>B.Pharm × Software</code> · <code>Uttarakhand, IN</code>
 
 </div>
 
@@ -12,25 +12,39 @@ B.Pharm student exploring software development, Android applications, automation
 
 ### About Me
 
-- Studying pharmacy (B.Pharm) while building practical software and automation tools on the side
-- Focused on offline-first Android applications, root-free Linux/VPS utilities, and bot-driven workflows
-- Interested in financial research, data analysis, and keeping software fast, minimal, and privacy-respecting
+I'm a B.Pharm student who builds practical software, Android applications, and Linux/VPS utilities. Alongside my pharmaceutical studies, I spend time on APK security analysis, automation tooling, financial research, and data analysis. I prefer clean, lightweight software that solves concrete problems without unnecessary complexity.
 
-### What I'm Working On
+### Current Focus
 
-- **[DroidScan](https://github.com/ayusharyaneth/DroidScan)** — Telegram-based Android APK security scanner built with TypeScript and the VirusTotal API v3.
-- **[Keepalive](https://github.com/ayusharyaneth/keepalive)** — Lightweight, root-free VPS keep-alive heartbeat utility written in pure Bash.
+- **Android & APK tooling** — offline-first mobile apps and APK security analysis workflows
+- **Linux & VPS utilities** — root-free Bash scripts and lightweight background services
+- **Automation & developer tools** — TypeScript and Node.js bots and CLI utilities
+- **Research & analysis** — financial research, data analysis, and pharmaceutical studies
 
-### Technology
+### Selected Projects
+
+- **[DroidScan](https://github.com/ayusharyaneth/DroidScan)** — Telegram-based Android APK security scanner in TypeScript using VirusTotal API v3, supporting large-file streaming (>20 MB) and optional AI summaries.
+- **[Keepalive](https://github.com/ayusharyaneth/keepalive)** — Root-free VPS keep-alive heartbeat utility in pure Bash, running bounded workload bursts via `tmux` or `systemd` with drift-free scheduling.
+
+### Technology and Tools
+
+**Languages**
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Runtime, Frameworks & Tools**
+
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-0F172A?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-1F2937?style=flat-square&logo=linux&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
 
 ### Connect
 
@@ -41,5 +55,5 @@ B.Pharm student exploring software development, Android applications, automation
 <br>
 
 <div align="center">
-  <img height="145" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ayusharyaneth&layout=compact&hide_border=true&theme=tokyonight" alt="Ayush top languages on GitHub" />
+  <img height="145" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ayusharyaneth&layout=compact&hide_border=true&theme=tokyonight" alt="Ayush Aryan top languages on GitHub" />
 </div>
