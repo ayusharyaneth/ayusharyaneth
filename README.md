@@ -1,24 +1,29 @@
-# Ayush Aryan
+```text
+$ whoami
+Ayush Aryan — B.Pharm student · Uttarakhand, India
 
-> *B.Pharm student building practical software, automation, and security tools.*
+$ interests
+Android · Software · Linux · Automation · Application security
+```
 
----
+### About
 
-— **ABOUT**
+I'm a B.Pharm student with a strong interest in software development and Android applications outside of academics. I enjoy exploring Linux, automation, and application security, and I spend my spare time building practical tools and experimenting with how systems work.
 
-I'm a B.Pharm student from Uttarakhand, India, with a strong interest in software and technology outside of academics. Most of my time away from coursework goes into Android development, software engineering, Linux, automation, and application security. I like keeping things simple, understanding how systems work, and building small tools that solve real problems.
+### Exploring
 
-— **SELECTED PROJECTS**
+- **android** — offline-first mobile architecture and local-first data storage
+- **software** — clean TypeScript and Node.js tooling for everyday workflows
+- **linux & automation** — shell scripting, lightweight services, and server utilities
+- **app security** — APK analysis workflows and defensive tooling
 
-1. **Sumvalo** — Offline-first personal finance Android application *(in development)*.
-2. **[Keepalive](https://github.com/ayusharyaneth/keepalive)** — Lightweight, root-free VPS keep-alive heartbeat utility in pure Bash.
-3. **[DroidScan](https://github.com/ayusharyaneth/DroidScan)** — Telegram-based Android APK security scanner integrating VirusTotal API v3.
+### Projects
 
-— **INTERESTS**
+- `sumvalo/` — Offline-first personal finance Android application *(in development)*
+- [`keepalive/`](https://github.com/ayusharyaneth/keepalive) — Lightweight, root-free VPS keep-alive heartbeat utility in pure Bash
+- [`droidscan/`](https://github.com/ayusharyaneth/DroidScan) — Telegram-based Android APK security scanner powered by VirusTotal API v3
 
-Android development · Software · Linux · Automation · Application security
-
-— **TECHNOLOGIES**
+### Toolkit
 
 `TypeScript` · `JavaScript` · `Node.js` · `Bash` · `Linux` · `Git`
 
