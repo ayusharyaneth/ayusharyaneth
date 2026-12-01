@@ -1,32 +1,59 @@
-```text
-$ whoami
-Ayush Aryan — B.Pharm student · Uttarakhand, India
+# AYUSH ARYAN
 
-$ interests
-Android · Software · Linux · Automation · Application security
-```
+**Methodical by training, builder by habit.**
+B.Pharm Student / Software & Technology Enthusiast
 
-### About
-
-I'm a B.Pharm student with a strong interest in software development and Android applications outside of academics. I enjoy exploring Linux, automation, and application security, and I spend my spare time building practical tools and experimenting with how systems work.
-
-### Exploring
-
-- **android** — offline-first mobile architecture and local-first data storage
-- **software** — clean TypeScript and Node.js tooling for everyday workflows
-- **linux & automation** — shell scripting, lightweight services, and server utilities
-- **app security** — APK analysis workflows and defensive tooling
-
-### Projects
-
-- `sumvalo/` — Offline-first personal finance Android application *(in development)*
-- [`keepalive/`](https://github.com/ayusharyaneth/keepalive) — Lightweight, root-free VPS keep-alive heartbeat utility in pure Bash
-- [`droidscan/`](https://github.com/ayusharyaneth/DroidScan) — Telegram-based Android APK security scanner powered by VirusTotal API v3
-
-### Toolkit
-
-`TypeScript` · `JavaScript` · `Node.js` · `Bash` · `Linux` · `Git`
+<sub>UTTARAKHAND, INDIA &nbsp;·&nbsp; ANDROID &nbsp;·&nbsp; LINUX &nbsp;·&nbsp; AUTOMATION &nbsp;·&nbsp; APP SECURITY</sub>
 
 ---
 
-<sub>[github.com/ayusharyaneth](https://github.com/ayusharyaneth) · [ayusharyan.in](https://www.ayusharyan.in/) · [@ayusharyaneth](https://x.com/ayusharyaneth)</sub>
+<table>
+  <tr>
+    <td width="26%" valign="top">
+      <strong>01 — ABOUT</strong>
+    </td>
+    <td width="74%" valign="top">
+      I study pharmacy (B.Pharm) and spend my time outside coursework building software. The same habits that matter in a lab—careful observation, attention to detail, and understanding how systems interact—carry over into how I approach Android development, Linux, automation, and application security.
+    </td>
+  </tr>
+  <tr>
+    <td width="26%" valign="top">
+      <strong>02 — INTERESTS</strong>
+    </td>
+    <td width="74%" valign="top">
+      <code>01</code> — Android Development<br>
+      <code>02</code> — Software Engineering<br>
+      <code>03</code> — Linux &amp; Automation<br>
+      <code>04</code> — Application Security
+    </td>
+  </tr>
+  <tr>
+    <td width="26%" valign="top">
+      <strong>03 — PROJECTS</strong>
+    </td>
+    <td width="74%" valign="top">
+      <code>01</code> &nbsp;<strong>Sumvalo</strong><br>
+      Offline-first personal finance Android application.<br><br>
+      <code>02</code> &nbsp;<strong><a href="https://github.com/ayusharyaneth/keepalive">Keepalive</a></strong><br>
+      Lightweight, root-free VPS keep-alive heartbeat utility in pure Bash.<br><br>
+      <code>03</code> &nbsp;<strong><a href="https://github.com/ayusharyaneth/DroidScan">DroidScan</a></strong><br>
+      Telegram-based Android APK security scanner powered by VirusTotal API v3.
+    </td>
+  </tr>
+  <tr>
+    <td width="26%" valign="top">
+      <strong>04 — TECHNOLOGY</strong>
+    </td>
+    <td width="74%" valign="top">
+      <code>TypeScript</code> &nbsp;·&nbsp; <code>JavaScript</code> &nbsp;·&nbsp; <code>Node.js</code> &nbsp;·&nbsp; <code>Bash</code> &nbsp;·&nbsp; <code>Linux</code> &nbsp;·&nbsp; <code>Git</code>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<sub>
+  <a href="https://github.com/ayusharyaneth">GitHub</a> &nbsp;·&nbsp;
+  <a href="https://www.ayusharyan.in/">ayusharyan.in</a> &nbsp;·&nbsp;
+  <a href="https://x.com/ayusharyaneth">X (@ayusharyaneth)</a>
+</sub>
