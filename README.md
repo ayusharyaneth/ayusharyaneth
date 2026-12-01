@@ -1,59 +1,45 @@
-# AYUSH ARYAN
+# Ayush Aryan
 
-**Methodical by training, builder by habit.**
-B.Pharm Student / Software & Technology Enthusiast
+**B.Pharm student · Building practical tools for Android, Linux, and security**
 
-<sub>UTTARAKHAND, INDIA &nbsp;·&nbsp; ANDROID &nbsp;·&nbsp; LINUX &nbsp;·&nbsp; AUTOMATION &nbsp;·&nbsp; APP SECURITY</sub>
+Hey, I'm Ayush—based in Uttarakhand, India. Outside of pharmacy school, I spend my time writing code, tinkering with Linux, and building small, useful software.
 
 ---
 
-<table>
-  <tr>
-    <td width="26%" valign="top">
-      <strong>01 — ABOUT</strong>
-    </td>
-    <td width="74%" valign="top">
-      I study pharmacy (B.Pharm) and spend my time outside coursework building software. The same habits that matter in a lab—careful observation, attention to detail, and understanding how systems interact—carry over into how I approach Android development, Linux, automation, and application security.
-    </td>
-  </tr>
-  <tr>
-    <td width="26%" valign="top">
-      <strong>02 — INTERESTS</strong>
-    </td>
-    <td width="74%" valign="top">
-      <code>01</code> — Android Development<br>
-      <code>02</code> — Software Engineering<br>
-      <code>03</code> — Linux &amp; Automation<br>
-      <code>04</code> — Application Security
-    </td>
-  </tr>
-  <tr>
-    <td width="26%" valign="top">
-      <strong>03 — PROJECTS</strong>
-    </td>
-    <td width="74%" valign="top">
-      <code>01</code> &nbsp;<strong>Sumvalo</strong><br>
-      Offline-first personal finance Android application.<br><br>
-      <code>02</code> &nbsp;<strong><a href="https://github.com/ayusharyaneth/keepalive">Keepalive</a></strong><br>
-      Lightweight, root-free VPS keep-alive heartbeat utility in pure Bash.<br><br>
-      <code>03</code> &nbsp;<strong><a href="https://github.com/ayusharyaneth/DroidScan">DroidScan</a></strong><br>
-      Telegram-based Android APK security scanner powered by VirusTotal API v3.
-    </td>
-  </tr>
-  <tr>
-    <td width="26%" valign="top">
-      <strong>04 — TECHNOLOGY</strong>
-    </td>
-    <td width="74%" valign="top">
-      <code>TypeScript</code> &nbsp;·&nbsp; <code>JavaScript</code> &nbsp;·&nbsp; <code>Node.js</code> &nbsp;·&nbsp; <code>Bash</code> &nbsp;·&nbsp; <code>Linux</code> &nbsp;·&nbsp; <code>Git</code>
-    </td>
-  </tr>
-</table>
+### A Little About Me
 
-<br>
+I'm currently pursuing a B.Pharm degree while exploring software development on the side. Most of what I build comes from everyday curiosity: learning how Android apps handle data locally, automating repetitive server tasks on Linux, and understanding how application security works in practice. I prefer learning by building real tools rather than collecting certificates.
 
-<sub>
-  <a href="https://github.com/ayusharyaneth">GitHub</a> &nbsp;·&nbsp;
-  <a href="https://www.ayusharyan.in/">ayusharyan.in</a> &nbsp;·&nbsp;
-  <a href="https://x.com/ayusharyaneth">X (@ayusharyaneth)</a>
-</sub>
+### What I'm Exploring
+
+- **Android development** — offline-first mobile apps and local-first privacy
+- **Software engineering** — TypeScript, Node.js, and dependable CLI tooling
+- **Linux & automation** — shell scripting, lightweight services, and server utilities
+- **Application security** — APK analysis workflows and defensive tooling
+
+### Featured Projects
+
+- **Sumvalo** — Offline-first personal finance Android application *(in progress; repository not yet public)*.
+- **[Keepalive](https://github.com/ayusharyaneth/keepalive)** — Lightweight, root-free VPS keep-alive heartbeat utility in pure Bash.
+- **[DroidScan](https://github.com/ayusharyaneth/DroidScan)** — Telegram-based Android APK security scanner with VirusTotal API v3 integration.
+
+### My Toolkit
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+### GitHub Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=ayusharyaneth&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
+### Connect
+
+[GitHub](https://github.com/ayusharyaneth) · [ayusharyan.in](https://www.ayusharyan.in/) · [X (@ayusharyaneth)](https://x.com/ayusharyaneth)
