@@ -1,86 +1,60 @@
-<p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/ayusharyaneth/ayush-here/main/assets/hero.svg" alt="Ayush — Developer · Automation & Security · Web3" />
-</p>
+<div align="center">
 
+# Ayush Aryan
 
-## 🧭 About
+**B.Pharm Student · Software, Android & Security**
+Building practical, privacy-conscious tools and automation · Uttarakhand, India
 
-I build practical tools that solve real problems — bots that hunt malware, scripts that keep servers alive, and apps that respect your privacy.
+<br>
 
-<p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/ayusharyaneth/ayush-here/main/assets/about-bento.svg" alt="About Ayush — now building, learning, ask me about, philosophy" />
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-ayusharyaneth-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ayusharyaneth)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ayusharyan.in-111827?style=flat-square&logo=vercel&logoColor=white)](https://www.ayusharyan.in/)
 
----
+</div>
 
-## 📌 Featured Projects
+<br>
 
-<p align="center">
-  <a href="https://github.com/ayusharyaneth/vt-apk-scanner-bot">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ayusharyaneth&repo=vt-apk-scanner-bot&theme=tokyonight&hide_border=true&show_owner=false" alt="vt-apk-scanner-bot — Telegram bot that scans APKs via the VirusTotal API" />
-  </a>
-</p>
+### About
 
-<p align="center">
-  <a href="https://github.com/ayusharyaneth/vps-keepalive">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ayusharyaneth&repo=vps-keepalive&theme=tokyonight&hide_border=true&show_owner=false" alt="vps-keepalive — root-free VPS uptime heartbeat in pure Bash" />
-  </a>
-  <a href="https://github.com/ayusharyaneth/Acuranza">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ayusharyaneth&repo=Acuranza&theme=tokyonight&hide_border=true&show_owner=false" alt="Acuranza — privacy-first, offline-first money tracker" />
-  </a>
-</p>
+I'm a B.Pharm student with a strong interest in software outside of academics—especially building Android applications, automating everyday workflows, and exploring how systems behave under the hood. I prefer an analytical, practical approach: keeping things simple, understanding the details, and shipping tools that solve real problems.
 
-<p align="center">
-  <a href="https://github.com/ayusharyaneth?tab=repositories"><sub>→ browse all repositories</sub></a>
-</p>
+### Currently Exploring
 
----
+- **Android development** — offline-first mobile architecture and local data privacy
+- **Software engineering** — clean TypeScript/Node.js tooling and reliable CLI workflows
+- **Linux and automation** — shell scripting, lightweight services, and server utilities
+- **Application security** — APK analysis workflows and defensive tooling
+- **Technology and problem-solving** — turning small, everyday friction points into useful software
 
-## 🛠️ Tech Stack
+### Selected Projects
 
-**Languages**
+**Sumvalo** — Offline-first personal finance Android application *(in development)*.
 
-<p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,python,bash" alt="Languages" /></a>
-</p>
+**[Keepalive](https://github.com/ayusharyaneth/keepalive)** — Lightweight, root-free VPS keep-alive heartbeat utility written in pure Bash.
 
-**Tools & Platforms**
+**[DroidScan](https://github.com/ayusharyaneth/DroidScan)** — Telegram-based Android APK security scanner powered by VirusTotal API v3.
 
-<p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,git,github,linux" alt="Tools and platforms" /></a>
-</p>
+### Technology
 
----
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## 📊 GitHub Stats
+<br>
 
-<p align="center">
-  <a href="https://github.com/ayusharyaneth">
-    <img height="140" src="https://github-readme-stats.vercel.app/api?username=ayusharyaneth&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
-    <img height="140" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayusharyaneth&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <img width="95%" src="https://raw.githubusercontent.com/ayusharyaneth/ayush-here/main/assets/contribution-graph.svg" alt="Contribution activity graph" />
-</p>
+<img src="https://streak-stats.demolab.com/?user=ayusharyaneth&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+</div>
 
 ---
 
-## 📬 Connect
+<div align="center">
 
-<p align="center"><i>Building something interesting? My inbox is open —</i></p>
+[GitHub](https://github.com/ayusharyaneth) · [ayusharyan.in](https://www.ayusharyan.in/)
 
-<p align="center">
-  <a href="https://github.com/ayusharyaneth"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>&nbsp;&nbsp;
-  <a href="https://twitter.com/ayusharyaneth"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>&nbsp;&nbsp;
-  <a href="https://t.me/AyushAryaneth"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-</p>
-
-<p align="center">
-  <img width="60%" src="https://raw.githubusercontent.com/ayusharyaneth/ayush-here/main/assets/divider.svg" alt="divider" />
-</p>
-
-<p align="center">
-  <sub>© 2026 Ayush</sub>
-</p>
+</div>
