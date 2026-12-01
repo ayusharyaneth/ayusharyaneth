@@ -20,10 +20,16 @@
 
 ### About Me
 
-- **Background** — Pursuing a B.Pharm degree while learning and building software independently.
-- **Approach** — Interested in practical programming, lightweight tooling, and clean user-focused design.
-- **Craft** — Prototyping small utilities that solve concrete day-to-day problems.
-- **Learning** — Growing through documentation, experimentation, and building real projects.
+<dl>
+  <dt>Background</dt>
+  <dd>Pursuing a B.Pharm degree while learning and building software independently.</dd>
+  <dt>Approach</dt>
+  <dd>Interested in practical programming, lightweight tooling, and clean user-focused design.</dd>
+  <dt>Craft</dt>
+  <dd>Prototyping small utilities that solve concrete day-to-day problems.</dd>
+  <dt>Learning</dt>
+  <dd>Growing through documentation, experimentation, and building real projects.</dd>
+</dl>
 
 ### Current Interests
 
