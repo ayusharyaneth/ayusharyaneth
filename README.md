@@ -4,15 +4,10 @@
 
 ### Building practical tools for Android, Linux, and everyday workflows.
 
-<sub>`B.Pharm Student` · `Technology Enthusiast` · `Developer` · `India`</sub>
-
-<br>
-<br>
+<sub>B.Pharm Student · Technology Enthusiast · Developer · India</sub>
 
 I'm a B.Pharm student exploring software development and practical digital tools —<br>
 turning everyday problems into small, lightweight projects.
-
-<br>
 
 [![GitHub](https://img.shields.io/badge/GitHub-ayusharyaneth-0D1117?style=flat-square&logo=github&logoColor=38BDF8)](https://github.com/ayusharyaneth)
 [![Website](https://img.shields.io/badge/Website-ayusharyan.in-0D1117?style=flat-square&logo=vercel&logoColor=38BDF8)](https://www.ayusharyan.in/)
@@ -49,13 +44,33 @@ turning everyday problems into small, lightweight projects.
 
 ### Current Interests
 
-| Area | Focus |
-| :--- | :--- |
-| `Android` | Offline-first mobile apps and local-first workflows |
-| `Automation` | TypeScript utilities and Telegram bot tooling |
-| `Open Source` | Maintaining small, readable, self-contained repositories |
-| `Linux & VPS` | Root-free shell scripts and background services |
-| `FinTech` | Privacy-conscious tracking and data-oriented tools |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Android Development</strong><br>
+      <sub>Offline-first mobile apps and local-first workflows.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Software &amp; Automation</strong><br>
+      <sub>TypeScript utilities and Telegram bot tooling.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Linux, VPS &amp; SysAdmin</strong><br>
+      <sub>Root-free shell scripts and background services.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>FinTech &amp; Personal Finance</strong><br>
+      <sub>Privacy-conscious tracking and data-oriented tools.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <strong>Open-Source Projects</strong> — <sub>Maintaining small, readable, self-contained repositories.</sub>
+    </td>
+  </tr>
+</table>
 
 ### Technology Stack
 
