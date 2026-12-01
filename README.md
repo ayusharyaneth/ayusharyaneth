@@ -4,11 +4,7 @@
 
 **Building practical tools for Android, Linux, and everyday workflows.**
 
-B.Pharm Student · Technology Enthusiast · Developer · India
-
-<br>
-
-I'm a B.Pharm student exploring software development and practical digital tools. Outside of pharmacy coursework, I like experimenting with new technologies and turning everyday problems into small, useful projects.
+<sub>B.Pharm Student · Technology Enthusiast · Developer · India</sub>
 
 <br>
 
@@ -22,18 +18,17 @@ I'm a B.Pharm student exploring software development and practical digital tools
 
 ### About Me
 
-- Pursuing a **B.Pharm** degree while learning and building software independently
-- Interested in practical programming, lightweight tooling, and clean user-focused design
-- Enjoy prototyping small utilities that solve concrete day-to-day problems
-- Learn by reading documentation, experimenting in public repositories, and iterating on real projects
+I'm a B.Pharm student exploring software development and practical digital solutions outside of my pharmacy coursework. I enjoy experimenting with new tools, reading documentation, and turning everyday problems into small, user-focused projects.
 
 ### Current Interests
 
-- **Android application development** — offline-first mobile apps and local-first workflows
-- **Software development & automation** — TypeScript utilities and Telegram bot tooling
-- **Open-source projects** — maintaining small, readable, self-contained repositories
-- **Linux, VPS & system administration** — root-free shell scripts and background services
-- **Financial technology & personal finance** — privacy-conscious tracking and data-oriented tools
+| Area | Focus |
+| :--- | :--- |
+| **Android** | Offline-first mobile applications and local-first workflows |
+| **Automation** | TypeScript utilities and Telegram bot tooling |
+| **Linux & VPS** | Root-free shell scripts and lightweight background services |
+| **Open Source** | Small, readable, self-contained repositories |
+| **Personal Finance** | Privacy-conscious tracking and data-oriented tools |
 
 ### Technology Stack
 
