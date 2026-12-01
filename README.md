@@ -2,30 +2,60 @@
 
 # Ayush Aryan
 
-**Building practical, lightweight tools for Android, Linux, and everyday automation.**
+### Building practical tools for Android, Linux, and everyday workflows.
 
-<sub>B.Pharm Student · Developer · India</sub>
+<sub>`B.Pharm Student` · `Technology Enthusiast` · `Developer` · `India`</sub>
+
+<br>
+<br>
+
+I'm a B.Pharm student exploring software development and practical digital tools —<br>
+turning everyday problems into small, lightweight projects.
 
 <br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-ayusharyaneth-0F172A?style=flat-square&logo=github&logoColor=white)](https://github.com/ayusharyaneth)
-[![Website](https://img.shields.io/badge/Website-ayusharyan.in-1E3A5F?style=flat-square&logo=vercel&logoColor=white)](https://www.ayusharyan.in/)
-[![X](https://img.shields.io/badge/X-@ayusharyaneth-0F172A?style=flat-square&logo=x&logoColor=white)](https://x.com/ayusharyaneth)
+[![GitHub](https://img.shields.io/badge/GitHub-ayusharyaneth-0D1117?style=flat-square&logo=github&logoColor=38BDF8)](https://github.com/ayusharyaneth)
+[![Website](https://img.shields.io/badge/Website-ayusharyan.in-0D1117?style=flat-square&logo=vercel&logoColor=38BDF8)](https://www.ayusharyan.in/)
+[![X](https://img.shields.io/badge/X-@ayusharyaneth-0D1117?style=flat-square&logo=x&logoColor=38BDF8)](https://x.com/ayusharyaneth)
 
 </div>
 
 ---
 
-### About
+### About Me
 
-I'm a **B.Pharm** student building practical software and automation tools alongside my pharmaceutical studies. I learn by shipping small, self-contained open-source projects—preferring clean, lightweight tools that solve concrete day-to-day problems.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Background</strong><br>
+      <sub>Pursuing a <strong>B.Pharm</strong> degree while learning and building software independently.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Approach</strong><br>
+      <sub>Focused on practical programming, lightweight tooling, and clean, user-focused design.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>What I Build</strong><br>
+      <sub>Small, purposeful utilities that solve concrete day-to-day problems.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>How I Learn</strong><br>
+      <sub>Reading documentation, experimenting in public repositories, and iterating on real projects.</sub>
+    </td>
+  </tr>
+</table>
 
-| Focus | Exploring |
+### Current Interests
+
+| Area | Focus |
 | :--- | :--- |
-| **Android** | Offline-first mobile apps and APK security tooling |
-| **Linux & VPS** | Root-free Bash utilities and lightweight background services |
-| **Automation** | TypeScript CLI utilities and Telegram bot workflows |
-| **FinTech & Data** | Personal finance tracking and data-oriented tools |
+| `Android` | Offline-first mobile apps and local-first workflows |
+| `Automation` | TypeScript utilities and Telegram bot tooling |
+| `Open Source` | Maintaining small, readable, self-contained repositories |
+| `Linux & VPS` | Root-free shell scripts and background services |
+| `FinTech` | Privacy-conscious tracking and data-oriented tools |
 
 ### Technology Stack
 
