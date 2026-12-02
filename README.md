@@ -6,7 +6,7 @@
 
 <sub>B.Pharm Student · Technology Enthusiast · Developer · India</sub>
 
-<p align="center">
+<p>
   <a href="https://github.com/ayusharyaneth"><img src="https://img.shields.io/badge/GitHub-ayusharyaneth-1E293B?style=flat-square&logo=github&logoColor=38BDF8&labelColor=0F172A" alt="GitHub" /></a>
   <a href="https://www.ayusharyan.in/"><img src="https://img.shields.io/badge/Website-ayusharyan.in-1E293B?style=flat-square&logo=vercel&logoColor=38BDF8&labelColor=0F172A" alt="Website" /></a>
   <a href="https://x.com/ayusharyaneth"><img src="https://img.shields.io/badge/X-@ayusharyaneth-1E293B?style=flat-square&logo=x&logoColor=38BDF8&labelColor=0F172A" alt="X" /></a>
@@ -14,7 +14,7 @@
 
 </div>
 
-> I'm a B.Pharm student exploring software development and practical digital tools, turning everyday problems into small, lightweight projects.
+> I'm a B.Pharm student exploring software development and practical digital tools—experimenting with new technologies and turning everyday problems into small, useful projects.
 
 ---
 
