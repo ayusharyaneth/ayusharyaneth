@@ -1,20 +1,23 @@
 <div align="center">
 
+<sub>B.Pharm Student · Technology Enthusiast · Developer · India</sub>
+
 # Ayush Aryan
 
 ### Building practical tools for Android, Linux, and everyday workflows.
 
-<sub>B.Pharm Student · Technology Enthusiast · Developer · India</sub>
+I'm a B.Pharm student exploring software development and practical digital tools.<br>
+Outside of pharmacy coursework, I like experimenting with new technologies and turning everyday problems into small, useful projects.
 
 <p>
-  <a href="https://github.com/ayusharyaneth"><img src="https://img.shields.io/badge/GitHub-ayusharyaneth-1E293B?style=flat-square&logo=github&logoColor=38BDF8&labelColor=0F172A" alt="GitHub" /></a>
-  <a href="https://www.ayusharyan.in/"><img src="https://img.shields.io/badge/Website-ayusharyan.in-1E293B?style=flat-square&logo=vercel&logoColor=38BDF8&labelColor=0F172A" alt="Website" /></a>
-  <a href="https://x.com/ayusharyaneth"><img src="https://img.shields.io/badge/X-@ayusharyaneth-1E293B?style=flat-square&logo=x&logoColor=38BDF8&labelColor=0F172A" alt="X" /></a>
+  <a href="https://github.com/ayusharyaneth"><strong>GitHub</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.ayusharyan.in/"><strong>ayusharyan.in</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://x.com/ayusharyaneth"><strong>X (@ayusharyaneth)</strong></a>
 </p>
 
 </div>
-
-> I'm a B.Pharm student exploring software development and practical digital tools—experimenting with new technologies and turning everyday problems into small, useful projects.
 
 ---
 
