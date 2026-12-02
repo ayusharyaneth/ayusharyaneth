@@ -1,25 +1,14 @@
-<div align="center">
-
 <sub>B.Pharm Student · Technology Enthusiast · Developer · India</sub>
 
 # Ayush Aryan
 
 ### Building practical tools for Android, Linux, and everyday workflows.
 
-I'm a B.Pharm student exploring software development and practical digital tools.<br>
-Outside of pharmacy coursework, I like experimenting with new technologies and turning everyday problems into small, useful projects.
+I'm a B.Pharm student exploring software development and practical digital tools. Outside of pharmacy coursework, I like experimenting with new technologies and turning everyday problems into small, useful projects.
 
-<p>
-  <a href="https://github.com/ayusharyaneth"><strong>GitHub</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://www.ayusharyan.in/"><strong>ayusharyan.in</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://x.com/ayusharyaneth"><strong>X (@ayusharyaneth)</strong></a>
-</p>
+<sub>**Elsewhere** &nbsp;·&nbsp; [GitHub](https://github.com/ayusharyaneth) &nbsp;/&nbsp; [ayusharyan.in](https://ayusharyan.in) &nbsp;/&nbsp; [X (@ayusharyaneth)](https://x.com/ayusharyaneth)</sub>
 
-</div>
-
----
+<br>
 
 ### About Me
 
