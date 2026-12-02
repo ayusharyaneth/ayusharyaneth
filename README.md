@@ -23,16 +23,6 @@ I'm a B.Pharm student exploring software development and practical digital tools
   <dd>Growing through documentation, experimentation, and building real projects.</dd>
 </dl>
 
-### Current Interests
-
-| Topic | Focus |
-| :--- | :--- |
-| `Android Development` | Offline-first mobile apps and local-first workflows |
-| `Software & Automation` | TypeScript utilities and Telegram bot tooling |
-| `Open-Source Projects` | Maintaining small, readable, self-contained repositories |
-| `Linux, VPS & SysAdmin` | Root-free shell scripts and background services |
-| `FinTech & Personal Finance` | Privacy-conscious tracking and data-oriented tools |
-
 ### Technology Stack
 
 **Languages**
